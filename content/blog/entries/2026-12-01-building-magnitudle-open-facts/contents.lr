@@ -14,7 +14,7 @@ Most of us are surprisingly bad at guessing how big or heavy everyday
 things are. Ask a room of people how tall the Eiffel Tower is, or how
 much a blue whale weighs, and the answers spread across an order of
 magnitude. That gap between intuition and reality is exactly what makes
-estimation fun to play with, so I built [magnitudle.net](https://www.magnitudle.net/),
+estimation fun to play with, so I built [magnitudle](https://www.magnitudle.net/),
 a small browser game where you guess the size and weight of everyday
 things and learn the real numbers as you go.
 
